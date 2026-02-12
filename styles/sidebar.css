@@ -1,0 +1,121 @@
+#sidebar {
+    background-color: #2A3647;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    width: 232px;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.sidebar_size {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    padding-block: 64px;
+    height: 100%;
+    justify-content: space-between;
+}
+
+#widget_1,
+#widget_2,
+#widget_3,
+#widget_4 {
+    box-sizing: border-box;
+    padding: 8px 12px;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 232px;
+}
+
+.sidelinks {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+    padding: 0px;
+}
+
+.sidebar_img_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: -15px;
+}
+
+.menu_bar,
+.privacy_and_noticy_container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.widget.active {
+    background-color: #1A1F2E !important;
+}
+
+.widget.active .sidebarimg {
+    filter: brightness(100);
+}
+
+.widget.active .sidebartext {
+    color: white;
+    font-weight: bold;
+}
+
+.widget.active:hover {
+    background-color: #1A1F2E !important;
+}
+
+.widget:hover {
+    background-color: #2A3D59 !important;
+}
+
+.nav_position_button {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+    padding-top: 16px;
+    padding-left: 60px;
+}
+
+#sidefoot a:hover {
+    color: rgb(29, 164, 238);
+    font-weight: 700;
+}
+
+.menuIcons p {
+    margin: 0;
+}
+
+.sidelinks a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 50px;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+#login-link a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: inherit;
+}
+
+#login-link img {
+    width: 20px;
+    height: 20px;
+}

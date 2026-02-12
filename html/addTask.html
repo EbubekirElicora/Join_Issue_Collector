@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="../assets/img/Capa 2.png">
+    <link rel="stylesheet" href="../styles/header.css">
+    <link rel="stylesheet" href="../styles/sidebar.css">
+    <link rel="stylesheet" href="../styles/addTask.css">
+    <link rel="stylesheet" href="../styles/addTask_Btn.css">
+    <link rel="stylesheet" href="../styles/addTask_contacts.css">
+    <link rel="stylesheet" href="../styles/addTask_template.css">
+    <link rel="stylesheet" href="../styles/summary.css">
+    <link rel="stylesheet" href="../styles/template.css">
+    <link rel="stylesheet" href="../styles/board_template.css">
+    <link rel="stylesheet" href="../styles/standart.css">
+    <link rel="stylesheet" href="../mobileResponsive/addTaskResponsive.css">
+    <link rel="stylesheet" href="../mobileResponsive/headerResponsive.css">
+    <link rel="stylesheet" href="../mobileResponsive/sidebarResponsive.css">
+    <link rel="stylesheet" href="../mobileResponsive/helpContentResponsive.css">
+    <script src="../js/utility.js"></script>
+    <script src="../js/header.js"></script>
+    <script src="../js/addTask.js"></script>
+    <script src="../js/addTaskDate.js"></script>
+    <script src="../js/addTaskCategory.js"></script>
+    <script src="../js/addTaskPriority.js"></script>
+    <script src="../js/addTaskValidation.js"></script>
+    <script src="../js/addTaskSubTasks.js"></script>
+    <script src="../js/addTaskTemplates.js"></script>
+    <script src="../js/board_template.js"></script>
+    <script src="../js/sidebar.js"></script>
+    <title>Add-Task</title>
+</head>
+
+<body>
+    <div w3-include-html="../Templates/sidebar.html"></div>
+    <div w3-include-html="../Templates/header.html"></div>
+    <section class="container_pos">
+        <div class="content_container_size">
+            <div class="headline_addTask_position">
+                <h1 class="headline_txt_addTask">Add Task</h1>
+                <img id="close_img" onclick="closeOverlay()" class="close_img" src="../assets/icons/close.png"
+                    alt="Close">
+            </div>
+            <section class="container_size">
+                <section class="left_container">
+                    <div>
+                        <form>
+                            <div class="d-flex">
+                                <div>
+                                    <label for="title">
+                                        Title
+                                    </label>
+                                    <span class="required_icon">*</span>
+                                </div>
+                                <div>
+                                    <input class="titlepicker-input" type="text" id="title" name="title"
+                                        placeholder="Enter a title">
+                                    <div class="errorMessage">This field is required</div>
+                                </div>
+                            </div>
+                            <div class="d-flex">
+                                <div>
+                                    <label for="description">Description</label>
+                                </div>
+                                <div>
+                                    <textarea class="description-picker-input" id="description" name="description"
+                                        placeholder="Enter a Description"></textarea>
+                                </div>
+                            </div>
+                            <div class="assigned_container">
+                                <div>
+                                    <label for="contactInput">Assigned to</label>
+                                </div>
+                                <div class="dropdown">
+                                    <div class="input-container">
+                                        <input class="pointer" type="text" id="contactInput"
+                                            placeholder="Select contacts to assign" readonly>
+                                        <div class="icons">
+                                            <img src="../assets/icons/arrow_drop_down_icon.png" id="dropdownIcon"
+                                                class="cursorPointer dropdownimg">
+                                            <img src="../assets/icons/arrow_drop_up_icon.png" id="dropdownIconUp"
+                                                class="cursorPointer dropdownimg d-none">
+                                        </div>
+                                    </div>
+                                    <div class="dropdown-content" id="dropdownContent"></div>
+                                </div>
+                                <!-- New container for selected contacts' initials -->
+                                <div id="selectedContactsInitials" class="selected-contacts-initials"></div>
+                            </div>
+                        </form>
+                    </div>
+                </section>
+                <section class="divider_line"></section>
+                <section class="right_container">
+                    <div class="datepicker_container">
+                        <label for="due_date">Due Date</label>
+                        <span class="required_icon">*</span>
+                        <input onclick="getDateToday()" type="date" id="date" class="datepicker-input"
+                            placeholder="yyyy-MM-dd">
+                        <div class="errorMessage">This field is required</div>
+                    </div>
+                    <section class="prio_container">
+                        <label for="prio">Priority</label>
+                        <div class="prio_btn_container">
+                            <button onclick="setPrio('urgent')" type="button" id="prioUrgent" class="prioBtnUrgent">
+                                <span>Urgent</span>
+                                <img src="../assets/icons/prio_urgent_icon.png">
+                            </button>
+                            <button onclick="setPrio('medium')" type="button" id="prioMedium"
+                                class="prioBtnMedium active">
+                                <span>Medium</span>
+                                <img src="../assets/icons/prio_medium_icon.png">
+                            </button>
+                            <button onclick="setPrio('low')" type="button" id="prioLow" class="prioBtnLow">
+                                <span>Low</span>
+                                <img src="../assets/icons/prio_low_icon.png">
+                            </button>
+                        </div>
+                    </section>
+                    <div class="category_container">
+                        <div>
+                            <span class="category_headline">Category
+                                <span class="required_icon">*</span>
+                            </span>
+                        </div>
+                        <div id="category_select" class="category_position" onclick="to_open_category_dropdown()">
+                            <div>
+                                <div id="select_txt" class="category_select">Select task category</div>
+                            </div>
+                            <div class="drop_down_img_category_container">
+                                <img id="drop_down_img_category" src="../assets/icons/arrow_drop_down_icon.png">
+                            </div>
+                        </div>
+                        <div class="select_category_container" id="category_dropdown">
+                        </div>
+                        <div class="errorMessage">This field is required</div>
+                    </div>
+                    <section class="subtask_container">
+                        <div class="subtask_input_container">
+                            <span class="subtasks_headline">Subtasks</span>
+                            <div class="subtask_input">
+                                <div style="width: 100%;">
+                                    <input onclick="show_subtask_container()"
+                                        onkeydown="if(event.key== 'Enter') addNewSubtask()" id="subtask_input"
+                                        class="input_subtask" type="text" name="subtasks" placeholder="Add new subtask">
+                                </div>
+                                <div id="add_subtask_container" class="add_subtask_container">
+                                    <img onclick="show_subtask_container()" id="show_subtask_container"
+                                        class="add_subtask_img" src="../assets/icons/Subtasks_add.png">
+                                    <div id="add_delete_container" class="add_delete_container">
+                                        <div class="delete_btn">
+                                            <img onclick="delete_text()" src="../assets/icons/subtask=close.png">
+                                        </div>
+                                        <div class="divider_line_subtask"></div>
+                                        <div class="add_btn">
+                                            <img onclick="add_new_text(event)" id="add_new_text_button"
+                                                src="../assets/icons/subtask=check.png">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="added_text" id="added_text"></div>
+                        </div>
+                    </section>
+                </section>
+            </section>
+            <form class="btn_container_addTask">
+                <div>
+                    <span class="required_container">
+                        <span class="required_icon">*</span>
+                        This field is required
+                    </span>
+                </div>
+                <div class="btn_position">
+                    <div class="clear_task_btn_container">
+                        <button onclick="resetAll(); if (typeof resetAllBoard === 'function') resetAllBoard();"
+                            class="clear_btn" type="button">Clear
+                            <img class="clear_icon" src="../assets/icons/clear_icon.png">
+                            <img class="clear_icon_blue d-none" src="../assets/icons/clear_icon_blue.png">
+                        </button>
+                    </div>
+                    <div class="create_task_btn_container">
+                        <button id="createTaskBtn" class="create_task_btn" type="submit">Create Task
+                            <img class="create_icon" src="../assets/icons/create_task_icon.png">
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div id="toast" class="toast"></div>
+    </section>
+    <script src="https://www.w3schools.com/lib/w3.js"></script>
+    <script>
+        includeHTML();
+    </script>
+</body>
+
+</html>

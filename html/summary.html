@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="../assets/img/Capa 2.png">
+    <link rel="stylesheet" href="../styles/sidebar.css">
+    <link rel="stylesheet" href="../styles/header.css">
+    <link rel="stylesheet" href="../styles/summary.css">
+    <link rel="stylesheet" href="../styles/standart.css">
+    <link rel="stylesheet" href="../mobileResponsive/summaryResponsive.css">
+    <link rel="stylesheet" href="../mobileResponsive/headerResponsive.css">
+    <link rel="stylesheet" href="../mobileResponsive/sidebarResponsive.css">
+    <link rel="stylesheet" href="../mobileResponsive/sidebarResponsive.css">
+    <link rel="stylesheet" href="../mobileResponsive/helpContentResponsive.css">
+    <script src="../js/firebase.js"></script>
+    <script src="../js/utility.js"></script>
+    <script src="../js/header.js"></script>
+    <script src="../js/summary.js"></script>
+    <script src="../js/sidebar.js"></script>
+    <script src="../script.js"></script>
+    <script src="../js/board.js"></script>
+    <script src="../js/addTaskDate.js"></script>
+    <title>Summary</title>
+</head>
+
+<body>
+    <div w3-include-html="../Templates/sidebar.html"></div>
+    <div w3-include-html="../Templates/header.html"></div>
+    <section class="memory_container">
+        <div class="button_container">
+            <div class="txt_container">
+                <h1 class="headline">Join 428
+                    <span class="mobile_headline_span d-none">Key Metrics at a Glance</span>
+                    <span class="dividing_line"></span>
+                    <span class="headline_span">Key Metrics at a Glance</span>
+                </h1>
+            </div>
+            <div class="d-flex">
+                <button class="to_do_container">
+                    <a class="go_to_board" href="../html/board.html">
+                        <img class="mobile_to_do_icon_blue d-none" src="../assets/icons/mobile_todo_icon_blue.png">
+                        <img class="mobile_to_do_icon_white d-none" src="../assets/icons/mobile_todo_icon_white.png">
+                        <img class="to_do_icon" src="../assets/icons/to-do-icon.png">
+                        <img class="to_do_icon_white d-none" src="../assets/icons/todo_icon_white.png">
+                        <div class="position_headline_span">
+                            <h1 class="todo_number" id="todo_number"> 0 </h1>
+                            <span class="to_do">To-do </span>
+                        </div>
+                    </a>
+                </button>
+                <button class="done_container">
+                    <a class="go_to_board" href="../html/board.html">
+                        <img class="done_icon" src="../assets/icons/done-icon.png">
+                        <img class="done_icon_white d-none" src="../assets/icons/done_icon_white.png">
+                        <div class="position_headline_span">
+                            <h1 class="done_number" id="done_number"> 0 </h1>
+                            <span class="done">Done</span>
+                        </div>
+                    </a>
+                </button>
+            </div>
+            <div class="d-flex">
+                <button class="urgent_container">
+                    <a class="go_to_board_urgent_btn" href="../html/board.html">
+                        <div class="container_position">
+                            <img class="urgent_icon" src="../assets/icons/urgent-icon.png">
+                            <div class="position_headline_span">
+                                <h1 class="urgent_number" id="urgent_number"> 0 </h1>
+                                <span class="urgent">Urgent</span>
+                            </div>
+                        </div>
+                        <div class="container_position">
+                            <span class="dividing_line_urgent"></span>
+                        </div>
+                        <div class="container_position">
+                            <div class="date_info_container">
+                                <span class="date_txt" id="date">No upcoming deadlines</span>
+                                <span class="info_txt">Upcoming Deadline</span>
+                            </div>
+                        </div>
+                    </a>
+                </button>
+                <section class="mobile_greets_container">
+                    <div class="greets_container">
+                        <div class="greets_text" id="greets_text"></div>
+                        <div class="greeted_user" id="greeted_user"></div>
+                    </div>
+                </section>
+            </div>
+            <div class="tasks_container">
+                <button class="tasks_in_board_container">
+                    <a class="go_to_board_task" href="../html/board.html">
+                        <h1 class="board_number" id="board_number"> 0 </h1>
+                        <span class="tasks_in_board">Tasks in<br>Board</span>
+                    </a>
+                </button>
+                <button class="tasks_in_progress_container">
+                    <a class="go_to_board_task" href="../html/board.html">
+                        <h1 class="progress_number" id="progress_number"> 0 </h1>
+                        <span class="tasks_in_progress">Tasks in<br>Progress</span>
+                    </a>
+                </button>
+                <button class="tasks_in_awaiting_container">
+                    <a class="go_to_board_task" href="../html/board.html">
+                        <h1 class="feedback_number" id="feedback_number"> 0 </h1>
+                        <span class="tasks_in_awaiting_feedback">Awaiting<br>Feedback</span>
+                    </a>
+                </button>
+            </div>
+        </div>
+
+    </section>
+    </div>
+
+    <script src="https://www.w3schools.com/lib/w3.js"></script>
+    <script>includeHTML();</script>
+</body>
+
+</html>

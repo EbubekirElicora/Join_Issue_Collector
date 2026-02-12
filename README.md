@@ -86,14 +86,14 @@ and structured state handling rather than isolated code snippets.
 
 ## Live Demo
 
-[Live Test](https://ebubekir-elicora.de/Join_428/html/log_in.html)
+[Live Test](https://ebubekir-elicora.de/Projekt_Join_Issue_Collector_Ebubekir_Elicora/html/log_in.html)
 
 # Running the Project Locally
 
 No build tools required.
 
 ```bash
-git clone https://github.com/EbubekirElicora/join_428.git
-cd join_428
+git clone https://github.com/EbubekirElicora/Projekt_Join_Issue_Collector_Ebubekir_Elicora.git
+cd Projekt_Join_Issue_Collector_Ebubekir_Elicora
 
 ```

@@ -1,0 +1,266 @@
+@media (max-width: 1420px) {
+
+    .content_container_size {
+        margin-left: 0;
+        overflow-y: auto;
+        height: calc(100vh - 100px);
+    }
+}
+
+@media (max-width: 1350px) {
+
+    .subTaskEditInput {
+        width: 100% !important;
+    }
+
+    .content_container_size {
+        width: 896px;
+    }
+
+    .divider_line {
+        margin: 0 40px;
+    }
+
+    .left_container,
+    .right_container {
+        width: 372px;
+    }
+
+    .container_size {
+        justify-content: flex-start;
+    }
+
+    .btn_position {
+        padding-right: 72px;
+    }
+}
+
+@media (max-width: 1320px) {
+
+    .content_container_size {
+        width: 856px;
+    }
+
+    .btn_position {
+        padding-right: 32px;
+    }
+}
+
+@media (max-width: 1130px) {
+
+    .content_container_size {
+        width: 800px;
+    }
+
+    .btn_position {
+        padding-right: 16px;
+        margin-bottom: 30px;
+    }
+
+    .left_container,
+    .right_container {
+        width: 352px;
+    }
+}
+
+@media (max-width: 1080px) {
+
+    .container_pos {
+        margin-left: 0;
+    }
+
+    .subtask_input_container {
+        margin-bottom: 8px;
+    }
+
+    .content_container_size {
+        height: calc(100vh - 140px);
+    }
+
+    .headline_addTask_position {
+        margin-bottom: 24px;
+        margin-top: 24px;
+    }
+
+    .btn_container_addTask {
+        margin-block-start: 32px;
+    }
+
+    .selected-contacts-initials .initials-container,
+    .remaining_contacts_addTask {
+        height: 40px;
+        width: 40px;
+    }
+}
+
+@media (max-width: 840px) {
+    .content_container_size {
+        width: 664px;
+        overflow-y: auto;
+        margin-bottom: 40px;
+    }
+
+    .left_container,
+    .right_container {
+        width: 300px;
+    }
+
+    .prioBtnMedium,
+    .prioBtnUrgent,
+    .prioBtnLow {
+        width: 94px;
+        font-size: 16px;
+    }
+}
+
+@media(max-width: 730px) {
+    .content_container_size{
+        width: 640px;
+    }
+ }
+
+@media (max-width: 700px) {
+    .divider_line {
+        display: none;
+    }
+
+    .required_container {
+        font-size: 14px;
+    }
+
+    .headline_addTask_position {
+        margin-bottom: 16px;
+        margin-top: 0;
+    }
+
+    .headline_txt_addTask {
+        font-size: 48px;
+    }
+
+    .d-flex,
+    .datepicker_container,
+    .category_container {
+        margin-block-end: 8px;
+    }
+
+    .assigned_container {
+        margin-block-end: 0;
+    }
+
+    .container_size {
+        flex-direction: column;
+    }
+
+    .content_container_size {
+        width: 100%;
+        overflow-y: auto;
+        height: 75vh;
+    }
+
+    .container_pos {
+        margin: 120px 8px 80px 8px;
+    }
+
+    .left_container,
+    .right_container {
+        width: 100%;
+    }
+
+    .prioBtnMedium,
+    .prioBtnUrgent,
+    .prioBtnLow {
+        width: 152px;
+        font-size: 16px;
+        height: 40px;
+    }
+
+    textarea {
+        height: 104px;
+        background-image: none;
+        font-size: 16px;
+    }
+
+    .btn_position {
+        padding-right: 0;
+        justify-content: flex-end;
+    }
+
+    input[type=text],
+    input[type=date i],
+    input[type=date],
+    select,
+    .category_position {
+        font-size: 16px;
+        height: 40px;
+    }
+
+    label,
+    .assigned_headline,
+    .category_headline,
+    .subtasks_headline,
+    .category_select,
+    .select_category,
+    .dropdown-content span {
+        font-size: 16px;
+    }
+
+    .initials {
+        font-size: 12px;
+    }
+
+    .selected-contacts-initials {
+        margin-top: 8px;
+    }
+
+    .btn_container_addTask {
+        flex-direction: column;
+        margin-block-start: 0;
+        margin-block-end: 8px;
+    }
+
+    .initials-container {
+        width: 20px;
+        height: 20px;
+    }
+
+    .selected-contacts-initials .initials-container .remaining_contacts_addTask {
+        width: 32px;
+        height: 32px;
+    }
+
+    .create_task_btn,
+    .clear_btn {
+        height: 40px;
+    }
+
+    .create_task_btn_container,
+    .clear_task_btn_container {
+        width: auto;
+    }
+}
+
+@media (max-width: 490px) {
+
+    .headline_addTask_position {
+        margin-bottom: 8px;
+    }
+
+    .required_container {
+        margin-bottom: 16px;
+    }
+}
+
+@media (max-width: 350px) {
+
+    .prioBtnMedium,
+    .prioBtnUrgent,
+    .prioBtnLow {
+        width: 96px;
+    }
+}
+
+@media (max-width: 330px) {
+    .btn_position {
+        justify-content: center;
+    }
+}
