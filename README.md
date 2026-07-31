@@ -449,11 +449,3 @@ Do not use real passwords or sensitive personal data when testing this project.
 ## Disclaimer
 
 This project was created for educational and portfolio purposes. It is an independent implementation inspired by common Kanban project-management workflows and is not affiliated with or endorsed by any commercial project-management platform.
-
----
-
-## Author
-
-**Ebubekir Elicora**
-
-[GitHub](https://github.com/EbubekirElicora) · [Portfolio](https://ebubekir-elicora.de/) · [LinkedIn](https://www.linkedin.com/in/ebubekir-eli%C3%A7ora-a27b47392/)
